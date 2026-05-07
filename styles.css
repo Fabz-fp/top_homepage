@@ -13,7 +13,9 @@ img {
     display: block;
 }
 
-/* HERO */
+/* ====================
+    HERO
+==================== */
 .hero {
     position: relative;
     overflow: hidden;
@@ -35,7 +37,7 @@ img {
 }
 .hero-container {
     padding: 1rem;
-    max-width: 360px;
+    max-width: 320px;
     margin: 0 auto;
 }
 .hero-image-wrapper {
@@ -78,4 +80,86 @@ img {
 }
 .hero-socials img {
     width: 32px;
+}
+
+/* ====================
+    PROJECTS
+==================== */
+.projects {
+    padding: 4rem 1rem;
+}
+.projects-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.projects-grid {
+    display: grid;
+    gap: 2rem;
+}
+
+.project-card {
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2 ease;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-image {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    color: white;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.red {
+  background-color: #a91b1b;
+}
+
+.purple {
+  background-color: #7c75d8;
+}
+
+.green {
+  background-color: #5d9448;
+}
+
+.pink {
+  background-color: #c061af;
+}
+
+.orange {
+  background-color: #d69237;
+}
+
+.blue {
+  background-color: #4ba2d6;
+}
+
+.project-content {
+    padding: 1rem;
+}
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.project-links {
+    display: flex;
+    gap: 0.5rem;
+}
+.project-links img {
+    width: 24px;
+}
+.project-content p {
+    color: #555;
+    line-height: 1.5;
 }
