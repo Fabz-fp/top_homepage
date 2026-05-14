@@ -85,7 +85,7 @@ img {
 @media (min-width: 768px) {
 
     .hero {
-        padding: 4rem 3rem;
+        padding: 4rem 3rem 0 3rem;
     }
     .hero-container {
         padding: 3rem;
@@ -118,6 +118,53 @@ img {
         justify-content: flex-end;
         gap: 1rem;
         margin-top: 2rem;
+    }
+}
+
+/* HERO DESKTOP */
+@media (min-width: 1100px) {
+    .hero {
+        padding: 0 5rem 4rem 5rem;
+    }
+    .hero-content {
+        display: flex;
+        align-items: center;
+        gap: 0;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0;
+        background: none;
+        box-shadow: none;
+    }
+    .hero-image-wrapper {
+        float: none;
+        margin: 0;
+        position: relative;
+        flex-shrink: 0;
+    }
+    .hero-image {
+        width: 600px;
+    }
+    .hero-name {
+        position: absolute;
+        top: 85%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: max-content;
+        font-size: 3rem;
+        color: white;
+    }
+    .hero-text {
+        background-color: white;
+        padding: 2rem;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    .hero-text h2 {
+        text-align: left;
+        margin-bottom: 1rem;
+    }
+    .hero-socials {
+        justify-content: flex-end;
     }
 }
 
@@ -207,7 +254,7 @@ img {
 /* PROJECTS TABLET */
 @media (min-width: 768px) {
     .projects {
-        padding: 5rem 3rem;
+        padding: 3rem 3rem 6rem 3rem;
     }
     .projects-title {
         text-align: left;
