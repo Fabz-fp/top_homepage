@@ -315,6 +315,7 @@ img {
 }
 .contact-row img {
     width: 24px;
+    filter: brightness(0) invert(1);
 }
 .contact-socials {
     display: flex;
